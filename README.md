@@ -51,7 +51,7 @@ Zalando search results (sponsored included), to find the article reference of a 
 | Parameter | In | Type | Required | Description |
 |---|---|---|---|---|
 | `query` | query | string | ✅ | Keywords |
-| `marketplace` | query | string (`de`, `fr`, `it`, `es`, `co.uk`) | — | Zalando store, e.g. de for zalando.de |
+| `marketplace` | query | string (`de`, `fr`, `it`, `es`, `co.uk`, `nl`) | — | Zalando store, e.g. de for zalando.de |
 
 ### Python example
 
